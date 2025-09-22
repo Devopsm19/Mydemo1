@@ -1,0 +1,17 @@
+1.Repo in GitHub
+Add files in project.
+for every remote folder v should have local folder
+
+…or create a new repository on the command line
+echo "# My1Repo" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/Devopsm19/My1Repo.git
+git push -u origin main
+
+…or push an existing repository from the command line
+git remote add origin https://github.com/Devopsm19/My1Repo.git
+git branch -M main
+git push -u origin main
